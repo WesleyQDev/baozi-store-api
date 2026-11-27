@@ -35,3 +35,7 @@ build/
 
 ### Local H2 Database ###
 data/
+
+### Postman ###
+.postman/
+postman/
